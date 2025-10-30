@@ -1,0 +1,15 @@
+{
+  "name": "pusik",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "di.lana",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "sass": "^1.89.2",
+    "vite": "^7.0.5"
+  }
+}

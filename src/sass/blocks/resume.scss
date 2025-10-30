@@ -1,0 +1,25 @@
+.resume {
+    &-about {
+        padding-top: 15px;
+    }
+    &-description {
+        padding-top: 15px;
+        padding-left: 30px;
+        font-family: Inconsolata, monospace;
+        
+    }
+}
+
+ .resume-marker {
+  list-style: none;
+  padding-left: 1.5em;
+}
+
+.resume-marker li::before {
+  content: "•";
+  font-size: 1.5em;
+  color: rgb(130, 197, 130);
+  margin-right: 0.5em;
+  position: relative;
+  left: -1em;
+}

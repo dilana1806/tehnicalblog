@@ -1,0 +1,66 @@
+.wrap {
+	width: 1400px;
+    margin: 0 auto;
+}
+
+.catalog {
+	&-content {
+		margin-top: 50px;
+		&-item {
+			display: flex;
+			flex-direction: row;
+			flex-wrap: wrap;
+			gap: 20px;
+			justify-content: space-between;
+		}
+	}
+	&-card {
+		box-shadow: 5px 5px 10px 0px rgba(0, 0, 0, 0.25);
+		width: 350px;
+		min-height: 310px;
+		// padding-left: 20px;
+		&-img {
+			// width: 100%; 
+			// height: 180px;
+			height: 250px;
+            width: 100%;
+            object-fit: cover;
+
+		 }
+		
+		&-info {
+			padding: 11px 12px 17px 12px;
+			border: 1px solid black;
+			border-top: none;
+			margin-bottom: 0;
+		}
+	
+		&-name {
+			color: #000;
+			font-size: 16px;
+			font-style: normal;
+			font-weight: 500;
+			line-height: normal;
+		}
+		
+	}
+}
+
+@media screen and (min-width: 360px) {
+.wrap {
+	width: 355px;    
+}
+
+}
+
+@media screen and (min-width: 780px) {
+.wrap {
+	width: 775px;    
+}
+}
+
+@media screen and (min-width: 1200px) {
+.wrap {
+	width: 1150px;    
+}
+}

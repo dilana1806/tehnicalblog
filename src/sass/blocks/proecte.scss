@@ -1,0 +1,24 @@
+.project  {
+       
+    &-name {
+        padding-top: 120px;
+        font-size: 36px;
+        color: #7e7b7b;
+    }
+    
+    &-description {
+        padding-top: 20px;
+    }
+   &-imagine {
+    padding-top: 15px;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+   }
+}
+
+.img-description {
+    padding-top: 10px;
+    font-style: italic;
+    font-size: 12px;
+}
